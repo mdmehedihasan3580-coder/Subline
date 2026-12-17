@@ -1,0 +1,6 @@
+{
+  "name": "SubCraft",
+  "description": "Create, sync, edit, and export millisecond-accurate SRT and VTT subtitle files from audio with interactive waveform alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
